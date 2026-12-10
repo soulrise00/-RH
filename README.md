@@ -1,7 +1,15 @@
 # 리만 가설 연구 Lean 검증 (Yun Jong Seok)
 
+## Public research / 공개 연구 자료
+
+- [연구 홈 · Research home](https://soulrise00.github.io/-RH/) — 두 연구의 소개와 한영 논문·그림 해설.
+- [07 · 소수합의 상쇄 / Cancellation in sparse prime sums](docs/research-07/07-paper) · [그림 해설 / Visual guides](docs/research-07/07-visual-guides)
+- [소수에서 공간으로 / From Primes to Space](docs/physics) — 접힌 격자에 관한 수학 모형 / A mathematical model of folded lattice graphs.
+
+아래는 기존 Lean 검증 프로젝트의 기술 안내입니다. / Below are the technical notes for the existing Lean projects.
+
 이 저장소는 Yun Jong Seok의 리만 가설 연구에 딸린 Lean 4 형식 증명을 공개하고
-GitHub Actions로 자동 검사하기 위한 저장소입니다. 논문은 아직 올리지 않았습니다.
+GitHub Actions로 자동 검사하기 위한 저장소입니다.
 
 AI 도구나 다른 사람이 검사 결과를 읽고 다시 검사하는 방법은 [AGENTS.md](AGENTS.md)에 정리했습니다.
 
@@ -73,7 +81,7 @@ lake env lean scripts/PrintAxioms.lean
 
 ## English summary
 
-This repository holds Lean 4 files for Yun Jong Seok's research on the Riemann Hypothesis. The papers are not uploaded yet. The Lean files are checked automatically by GitHub Actions; a push reruns only the job whose files changed.
+This repository holds Lean 4 files for Yun Jong Seok's research on the Riemann Hypothesis. See the public research links above for the bilingual papers and visual guides. The Lean files are checked automatically by GitHub Actions; a push reruns only the job whose files changed.
 
 - `rhlean/` formalizes the implication **(G) ⇒ RH** (`Glog_implies_RH`). Here (G) is a bound B(X) ≤ C√X (log 2X)^a. **(G) itself is not proved, so this project does not prove RH.** CI fails on any compile error, any `sorry`, any axiom beyond `propext`, `Classical.choice` and `Quot.sound`, any `axiom` declaration, or a file with no `#print axioms` line.
 - `grh-lean/` is an unmodified copy of the public grh-lean project (commit `72fead10`, Apache-2.0), a Lean proof based on Levent Alpöge's. CI builds the compact edition and checks the axioms of its five main theorems. A build can take several hours; if it hits GitHub's 6-hour limit, rerun the workflow and it resumes from cache.
