@@ -1,0 +1,12 @@
+PASS _private.Cutoff.0.Prime07.cutoff_from_bracket
+PASS Prime07.cutoff_462
+PASS Prime07.CutoffAdmits._proof_1
+PASS _private.Cutoff.0.Prime07.log_4096_bounds
+PASS _private.Cutoff.0.Prime07.cutoff_from_bracket._proof_2
+PASS Prime07.CutoffAdmits
+PASS Prime07.cutoff_3634
+PASS _private.Cutoff.0.Prime07.log_two_bounds
+PASS Prime07.cutoff_2048
+PASS _private.Cutoff.0.Prime07.log_924_bounds
+PASS _private.Cutoff.0.Prime07.log_7268_bounds
+Scoped Lean.Environment.replay: 11 kernel declarations including 10 theorems; no local axiom or omitted proof dependency; imported dependency modules not replayed.
