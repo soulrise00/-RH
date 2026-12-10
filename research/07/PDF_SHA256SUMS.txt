@@ -1,0 +1,4 @@
+3b034906886f586ce6b118af00c3b2c07151656194ba73df0d463754223e60d6  docs/research-07/07-paper/Prime_Centered_Energy_EN.pdf
+eba79540fc6987e14dadadc504054ff30b0664f6d4fa6085efc0d7159d00b471  docs/research-07/07-paper/Prime_Centered_Energy_KO.pdf
+2165cece9b959330b6cee3a4528596b10bef2e83ad42dff825b885444df1f038  docs/research-07/07-visual-guides/Prime_Arithmetic_Visual_Guide_EN.pdf
+3775703f2a0160a7aa763fa12e16b71d5760b8ac1e74f615df7d689452815b88  docs/research-07/07-visual-guides/Prime_Arithmetic_Visual_Guide_KO.pdf

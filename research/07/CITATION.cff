@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the paper or repository and specify the version used."
+title: "Arithmetic Cancellation in Sparse Prime Sums"
+type: software
+authors:
+  - family-names: Yun
+    given-names: Jong Seok
+repository-code: "https://github.com/soulrise00/-RH"
+version: "07.1"
+date-released: 2026-12-10
