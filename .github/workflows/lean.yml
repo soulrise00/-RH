@@ -1,0 +1,165 @@
+name: Lean check
+
+on:
+  push:
+  workflow_dispatch:
+    inputs:
+      skip_grh:
+        description: "Skip the grh-compact build (it takes hours)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+# Concurrency is set per job and never cancels a running job, so a later
+# push (for example a README edit) does not throw away hours of grh-compact
+# build. A newer run waits for the running one instead.
+
+jobs:
+  changes:
+    name: Which parts changed
+    runs-on: ubuntu-latest
+    outputs:
+      rhlean: ${{ steps.diff.outputs.rhlean }}
+      grh: ${{ steps.diff.outputs.grh }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Compare with the previous push
+        id: diff
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          rh=true; grh=true
+          # On a push whose previous commit is known, run a job only if its
+          # files changed. Otherwise (first push, manual run) run both.
+          if [ "$EVENT" = push ] && [ -n "$BEFORE" ] && ! echo "$BEFORE" | grep -qE '^0+$' \
+             && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            files=$(git diff --name-only "$BEFORE" "$GITHUB_SHA")
+            echo "Changed files:"; echo "$files"
+            echo "$files" | grep -qE '^(rhlean/|scripts/check_rhlean\.sh$|\.github/workflows/lean\.yml$)' || rh=false
+            echo "$files" | grep -qE '^(grh-lean/grh-compact/|scripts/check_grh_axioms\.sh$|\.github/workflows/lean\.yml$)' || grh=false
+          fi
+          echo "rhlean=$rh grh=$grh"
+          echo "rhlean=$rh" >> "$GITHUB_OUTPUT"
+          echo "grh=$grh" >> "$GITHUB_OUTPUT"
+
+  rhlean:
+    name: rhlean (papers' Lean files)
+    needs: changes
+    if: ${{ needs.changes.outputs.rhlean == 'true' }}
+    concurrency:
+      group: rhlean-${{ github.ref }}
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Lean and fetch the Mathlib cache
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: rhlean
+          # The check script compiles every file itself; the library
+          # target Rhlean is only a placeholder, so it is not built here.
+          build: false
+          test: false
+          lint: false
+          use-mathlib-cache: true
+          use-github-cache: false
+
+      - name: Check every file (errors, sorry, axioms)
+        run: JOBS=2 bash scripts/check_rhlean.sh
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rhlean-logs
+          path: logs/rhlean
+          retention-days: 90
+
+  grh-compact:
+    name: grh-lean compact edition
+    needs: changes
+    if: ${{ needs.changes.outputs.grh == 'true' && (github.event_name == 'push' || !inputs.skip_grh) }}
+    concurrency:
+      group: grh-compact-${{ github.ref }}
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    # GitHub-hosted jobs stop at 6 hours. The build below stops itself at
+    # 320 minutes and the partial build is cached, so a rerun continues it.
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Free disk space and add swap
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+          sudo swapoff -a || true
+          sudo fallocate -l 8G /swapfile2 && sudo chmod 600 /swapfile2
+          sudo mkswap /swapfile2 && sudo swapon /swapfile2
+          free -g
+
+      - name: Install Lean and fetch the Mathlib cache
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: grh-lean/grh-compact
+          build: false
+          test: false
+          lint: false
+          use-mathlib-cache: true
+          use-github-cache: false
+
+      - name: Restore build cache
+        uses: actions/cache/restore@v4
+        with:
+          path: grh-lean/grh-compact/.lake/build
+          key: grh-compact-build-${{ hashFiles('grh-lean/grh-compact/lean-toolchain', 'grh-lean/grh-compact/lake-manifest.json') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            grh-compact-build-${{ hashFiles('grh-lean/grh-compact/lean-toolchain', 'grh-lean/grh-compact/lake-manifest.json') }}-
+
+      - name: Build (stops at 320 minutes; rerun to continue)
+        id: build
+        working-directory: grh-lean/grh-compact
+        run: |
+          mkdir -p ../../logs/grh-compact .lake/build
+          touch ../../logs/grh-compact/.build-start
+          set +e
+          timeout 320m lake build 2>&1 | tee ../../logs/grh-compact/build.log | grep -E "^(✔|✖|error|Build)" | tail -n 200
+          rc=${PIPESTATUS[0]}
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          # Number of modules compiled in this run (0 = everything came from cache).
+          built=$(find .lake/build -type f -name '*.olean' -newer ../../logs/grh-compact/.build-start | wc -l)
+          echo "built=$built" >> "$GITHUB_OUTPUT"
+          echo "Modules compiled in this run: $built"
+          if [ "$rc" = 124 ]; then
+            echo "::warning::Build reached the time limit. The partial build is cached; rerun this workflow to continue."
+          fi
+          exit $rc
+
+      # The build cache is large (several GB of a 10 GB limit), so it is saved
+      # only when this run compiled something new.
+      - name: Save build cache
+        if: ${{ always() && steps.build.outcome != 'skipped' && steps.build.outputs.built != '0' }}
+        uses: actions/cache/save@v4
+        with:
+          path: grh-lean/grh-compact/.lake/build
+          key: grh-compact-build-${{ hashFiles('grh-lean/grh-compact/lean-toolchain', 'grh-lean/grh-compact/lake-manifest.json') }}-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Axiom check of the five main theorems
+        if: steps.build.outcome == 'success'
+        run: bash scripts/check_grh_axioms.sh
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: grh-compact-logs
+          path: logs/grh-compact
+          retention-days: 90
