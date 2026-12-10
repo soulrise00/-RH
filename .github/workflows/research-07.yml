@@ -1,0 +1,34 @@
+name: Research 07 verification
+on:
+  push:
+    branches: [main]
+    paths: ["research/07/**", ".github/workflows/research-07.yml"]
+  pull_request:
+    branches: [main]
+    paths: ["research/07/**", ".github/workflows/research-07.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          lake-package-directory: research/07
+          auto-config: false
+          build: false
+          use-mathlib-cache: true
+          use-github-cache: false
+      - name: Lean proof audit and finite exact certificate
+        working-directory: research/07
+        run: bash verification/verify.sh
+      - name: Verify and replay the three divisor cutoffs
+        working-directory: research/07
+        run: |
+          lake env lean --root=cutoff -o cutoff/Cutoff.olean cutoff/Cutoff.lean
+          lake env lean --run cutoff/Replay.lean cutoff/Cutoff.olean
