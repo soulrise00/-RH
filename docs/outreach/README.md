@@ -12,3 +12,14 @@
 Use only these two public tracks. Before preparing outreach, check the author's private sent-mail register with permission. Obtain approval for the exact recipient, body and attachment; one designated sender acts on each message. No repeat mail to the same person or newsroom. Do not put account credentials, private correspondence, recipient lists, unpublished manuscripts or access tokens here.
 
 When reporting a technical check, name the manuscript edition, theorem, command and verified scope. Distinguish public links, finite checks and proofs.
+
+
+## Community and event links / 커뮤니티와 행사 등록처
+
+| Service | Purpose |
+| --- | --- |
+| [Hugging Face Forums](https://discuss.huggingface.co/) | AI research and reproducible demonstrations / AI 연구와 재현 가능한 데모 |
+| [Lean Zulip](https://leanprover.zulipchat.com/) | Lean and formal mathematics / Lean과 형식수학 |
+| [Wolfram Community](https://community.wolfram.com/) | Wolfram Language and computational mathematics / Wolfram 언어와 계산수학 |
+| [Wolfram Cloud](https://www.wolframcloud.com/) | Notebook execution service, not a discussion forum / 노트북 실행 서비스 |
+| [KIAS Conference Portal](https://symposia.kias.re.kr/portal/) | Event-specific registration, not an AI community / 고등과학원 행사별 참가 등록 |
