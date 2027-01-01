@@ -2,15 +2,15 @@
 
 **ZEROZONE Research Institute · aiXiv 공개 연구 기록 / Public research record**
 
-2027년 1월 1일 18:51 KST 기준, aiXiv에 공개된 원고 16편 중 15편은 목록 등재, 1편은 신규 등록 심사 중입니다. 아래는 각 난제의 원문과 공개 원고, 해당 논문이 입증하거나 주장하는 정확한 범위를 연결한 기록입니다.
+2027년 1월 1일 19:04 KST 기준, aiXiv에 공개된 원고 17편 중 16편은 목록 등재, 1편은 신규 등록 심사 중입니다. 아래는 각 난제의 원문과 공개 원고, 해당 논문이 입증하거나 주장하는 정확한 범위를 연결한 기록입니다.
 
-As of 1 January 2027, 18:51 KST, 16 manuscripts have public aiXiv records: 15 listed and one new submission checking. The table links the original questions and public papers, with their specific mathematical scope.
+As of 1 January 2027, 19:04 KST, 17 manuscripts have public aiXiv records: 16 listed and one new submission checking. The table links the original questions and public papers, with their specific mathematical scope.
 
 > **범위 / Scope:** 제한된 정리, 상한 개선 및 조건부 결과를 포함합니다. 난제 전체 해결을 뜻하지 않으며, aiXiv 목록 등재는 학술지 동료심사 통과 또는 독립 재현 인증과 동일하지 않습니다. / These are restricted theorems, improved bounds and conditional results, not claims that the underlying open problems are fully solved. Listing is not journal peer review or certification of independent reproduction.
 
 ## 공개 논문 / Public manuscripts
 
-15편이 목록 등재되었으며, 그중 10편은 해당 난제 목록의 실제 결과 연결도 이전 확인했습니다. 4·6·13·14·15번은 목록 등재되었으나 난제 목록 연결은 아직 확인되지 않았으며 16번은 신규 심사 중입니다. / Fifteen papers are listed; ten have previously verified problem-index associations. Rows 4, 6, 13, 14 and 15 are listed but their problem-index association is not yet confirmed; row 16 is checking.
+16편이 목록 등재되었으며, 그중 10편은 해당 난제 목록의 실제 결과 연결도 이전 확인했습니다. 4·6·13·14·15·16번은 목록 등재되었으나 난제 목록 연결은 아직 확인되지 않았으며 17번은 신규 심사 중입니다. / Sixteen papers are listed; ten have previously verified problem-index associations. Rows 4, 6, 13, 14, 15 and 16 are listed but their problem-index association is not yet confirmed; row 17 is checking.
 
 [aiXiv 연구자 프로필 / Research profile](https://aixiv.online/user/soulrise00) · [논문 검수 체크리스트 / Submission checklist](quality-checklist.md)
 
@@ -33,7 +33,8 @@ As of 1 January 2027, 18:51 KST, 16 manuscripts have public aiXiv records: 15 li
 | 13 | [Ramanujan — 사변수 이차형식의 예외 정수 / Exceptional integers for quaternary forms](https://aixiv.online/problems/ramanujans-exceptional-integers-for-forms-2-x2-y2-z2-nu2) | [2701.00091 v1](https://aixiv.online/abs/2701.00091) · [PDF](https://aixiv.online/pdf/2701.00091v1) · [Source](https://aixiv.online/src/2701.00091v1) | 모든 홀수 `n≥3`에서 예외 정수의 정확한 개수·최대값 및 `25n−1008≤L(n)≤25n−24`, 양 끝값 무한히 달성; 결손의 극한분포 26개 값, 평균 `892/3`. `n=1` 예외 없음. Ramanujan·Hong 선행 분류·상한 인정. / Exact counts and largest exceptions, sharp two-sided bounds and limiting gap distribution for the specified forms; prior classification and upper bound credited. | 등재 / Listed |
 | 14 | [Erdős #124 — 여러 밑의 서로 다른 거듭제곱 합 / Sums of distinct powers of several bases](https://aixiv.online/problems/erdos-124) | [2701.00551 v1](https://aixiv.online/abs/2701.00551) · [PDF](https://aixiv.online/pdf/2701.00551v1) · [Source](https://aixiv.online/src/2701.00551v1) | 홀수 `d≥3`, 지수 하한 `s≥1`의 `{2,d}` 거듭제곱 합에서 `max(v₂(d−1),v₂(d+1))≥⌈s/2⌉`이면 정확한 도체 공식 6개 분기; 일반 밑 집합 추측은 미결. / Exact conductor formula for the stated binary-plus-odd residue families; not the general conjecture. Prior Honeycutt results credited and full-preprint comparison limited. | 등재 / Listed |
 | 15 | [Erdős #425(ii) — 서로 다른 고차 곱 / Distinct higher products](https://aixiv.online/problems/erdos-425) | [2701.00552 v1](https://aixiv.online/abs/2701.00552) · [PDF](https://aixiv.online/pdf/2701.00552v1) · [Source](https://aixiv.online/src/2701.00552v1) | 고정된 정수 `r≥4`, 모든 원소 소인수 개수 `Ω(a)≤2`에서 `α=(r+1)/(2r)`, 상한 `π(N)+Oᵣ(N^α/(log N)^(2α))` (짝수 r), 홀수 r은 로그 지수 `1/r`; Naor–Verstraëte 정리 사용. / Restricted upper bound for primes and semiprimes, matching the conjectured upper-bound scale for even r only within this family. Not the unrestricted conjecture. | 등재 / Listed |
-| 16 | [Erdős #535 — 모든 쌍의 최대공약수가 같은 정수 집합 / Equal-gcd sunflowers](https://aixiv.online/problems/erdos-535) | [2701.00553 v1](https://aixiv.online/abs/2701.00553) · [PDF](https://aixiv.online/pdf/2701.00553v1) · [Source](https://aixiv.online/src/2701.00553v1) | 소인수 종류 수 `ω(a)≤k` 고정, 일반 equal-gcd sunflower 금지 시 `r≥k+2`이면 정확한 점근 차수 `Θ((log N)^k)`, `r=k+1≥3`이면 `Θ((log N)^k/log log N)`. 일반/강한 변형 전체와 다른 제한 극값 정리. / Matching upper and lower asymptotic orders for fixed distinct-prime support, not the unrestricted or strong-sunflower problem. | 신규 확인 중 / Checking |
+| 16 | [Erdős #535 — 모든 쌍의 최대공약수가 같은 정수 집합 / Equal-gcd sunflowers](https://aixiv.online/problems/erdos-535) | [2701.00553 v1](https://aixiv.online/abs/2701.00553) · [PDF](https://aixiv.online/pdf/2701.00553v1) · [Source](https://aixiv.online/src/2701.00553v1) | 소인수 종류 수 `ω(a)≤k` 고정, 일반 equal-gcd sunflower 금지 시 `r≥k+2`이면 정확한 점근 차수 `Θ((log N)^k)`, `r=k+1≥3`이면 `Θ((log N)^k/log log N)`. 일반/강한 변형 전체와 다른 제한 극값 정리. / Matching upper and lower asymptotic orders for fixed distinct-prime support, not the unrestricted or strong-sunflower problem. | 등재 / Listed |
+| 17 | [Erdős #700 — 이항계수의 최대공약수 / Minimal gcd of binomial coefficients](https://aixiv.online/problems/erdos-700) | [2701.00555 v1](https://aixiv.online/abs/2701.00555) · [PDF](https://aixiv.online/pdf/2701.00555v1) · [Source](https://aixiv.online/src/2701.00555v1) | 소수 `q>16`에서 `f(16q)`의 정확한 이진 자릿수 공식, 모든 홀수의 예외 개수 `Θ(X^θ)`, `θ=log₂ρ≈0.4867332841<1/2`, 소수 예외에는 상한만. 일반 추측 미결. / Exact cofactor-16 formula and sharp odd-integer digit-defined exception exponent; upper bound only for prime exceptions. | 신규 확인 중 / Checking |
 
 ## 검증 원칙 / Verification principles
 
