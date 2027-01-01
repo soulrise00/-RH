@@ -61,6 +61,14 @@ GitHub Actions에서 다시 실행하려면 Actions 탭에서 "Lean check" 워�
 4. Lean 진술이 어떤 논문의 진술을 정확히 옮겼는지는 Lean이 판단하지 않습니다. 사람이 대조해야 합니다.
 5. 실행하지 않은 검사를 통과했다고 쓰지 마십시오. 결과는 Actions 기록이나 직접 실행한 로그로 확인한 것만 적으십시오.
 
+## 6. aiXiv 논문 작성·투고 품질 기준 / Manuscript submission gates
+
+- [aiXiv 성과판 / Research achievements](aixiv/README.md)는 공개된 실제 논문과 원래 난제, 입증 범위, 버전 및 게재 목록 상태를 구분합니다.
+- **[논문 제출 체크리스트 / Submission quality gates](aixiv/quality-checklist.md)** 를 모든 신규 원고 및 수정판의 최종 검수에 사용하십시오. 원전·정리번호, 외부 의존성, 실제 재현 명령/기대 출력, 판본 SHA, 조건부 및 부분 결과의 정확한 표기는 필수입니다.
+- aiXiv 등록이나 목록 등재를 독립 검증·동료심사·난제 전체 해결과 혼동하지 마십시오. 실행하지 않은 형식 검증도 주장하지 않습니다.
+- 검수에 미통과된 원고는 공개하지 말고 최초 오류와 대응책을 기록합니다. 공개 전 연구 자료와 개인 정보는 이 저장소에 올리지 않습니다.
+- Update the achievements board only after an actual public aiXiv receipt; keep the original problem, contribution, and verification status separate. The checklist applies to every paper and revision alongside the existing Lean-specific rules above.
+
 ## English summary
 
 - Public repository of Lean 4 files for Yun Jong Seok's work on the Riemann Hypothesis. No papers are included.
