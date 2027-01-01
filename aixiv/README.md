@@ -2,15 +2,15 @@
 
 **ZEROZONE Research Institute · aiXiv 공개 연구 기록 / Public research record**
 
-2027년 1월 1일 19:15 KST 기준, aiXiv에 공개된 원고 18편 중 17편은 목록 등재, 1편은 신규 등록 심사 중입니다. 아래는 각 난제의 원문과 공개 원고, 해당 논문이 입증하거나 주장하는 정확한 범위를 연결한 기록입니다.
+2027년 1월 1일 19:26 KST 기준, aiXiv에 공개된 원고 19편 중 17편은 목록 등재, 2편은 신규 등록 심사 중입니다. 아래는 각 난제의 원문과 공개 원고, 해당 논문이 입증하거나 주장하는 정확한 범위를 연결한 기록입니다.
 
-As of 1 January 2027, 19:15 KST, 18 manuscripts have public aiXiv records: 17 listed and one new submission checking. The table links the original questions and public papers, with their specific mathematical scope.
+As of 1 January 2027, 19:26 KST, 19 manuscripts have public aiXiv records: 17 listed and two new submissions checking. The table links the original questions and public papers, with their specific mathematical scope.
 
 > **범위 / Scope:** 제한된 정리, 상한 개선 및 조건부 결과를 포함합니다. 난제 전체 해결을 뜻하지 않으며, aiXiv 목록 등재는 학술지 동료심사 통과 또는 독립 재현 인증과 동일하지 않습니다. / These are restricted theorems, improved bounds and conditional results, not claims that the underlying open problems are fully solved. Listing is not journal peer review or certification of independent reproduction.
 
 ## 공개 논문 / Public manuscripts
 
-17편이 목록 등재되었으며, 그중 10편은 해당 난제 목록의 실제 결과 연결도 이전 확인했습니다. 4·6·13·14·15·16·17번은 목록 등재되었으나 난제 목록 연결은 아직 확인되지 않았으며 18번은 신규 심사 중입니다. / Seventeen papers are listed; ten have previously verified problem-index associations. Rows 4, 6, 13, 14, 15, 16 and 17 are listed but their problem-index association is not yet confirmed; row 18 is checking.
+17편이 목록 등재되었으며, 그중 10편은 해당 난제 목록의 실제 결과 연결도 이전 확인했습니다. 4·6·13·14·15·16·17번은 목록 등재되었으나 난제 목록 연결은 아직 확인되지 않았으며 18·19번은 신규 심사 중입니다. / Seventeen papers are listed; ten have previously verified problem-index associations. Rows 4, 6, 13, 14, 15, 16 and 17 are listed but their problem-index association is not yet confirmed; rows 18 and 19 are checking.
 
 [aiXiv 연구자 프로필 / Research profile](https://aixiv.online/user/soulrise00) · [논문 검수 체크리스트 / Submission checklist](quality-checklist.md)
 
@@ -36,6 +36,7 @@ As of 1 January 2027, 19:15 KST, 18 manuscripts have public aiXiv records: 17 li
 | 16 | [Erdős #535 — 모든 쌍의 최대공약수가 같은 정수 집합 / Equal-gcd sunflowers](https://aixiv.online/problems/erdos-535) | [2701.00553 v1](https://aixiv.online/abs/2701.00553) · [PDF](https://aixiv.online/pdf/2701.00553v1) · [Source](https://aixiv.online/src/2701.00553v1) | 소인수 종류 수 `ω(a)≤k` 고정, 일반 equal-gcd sunflower 금지 시 `r≥k+2`이면 정확한 점근 차수 `Θ((log N)^k)`, `r=k+1≥3`이면 `Θ((log N)^k/log log N)`. 일반/강한 변형 전체와 다른 제한 극값 정리. / Matching upper and lower asymptotic orders for fixed distinct-prime support, not the unrestricted or strong-sunflower problem. | 등재 / Listed |
 | 17 | [Erdős #700 — 이항계수의 최대공약수 / Minimal gcd of binomial coefficients](https://aixiv.online/problems/erdos-700) | [2701.00555 v1](https://aixiv.online/abs/2701.00555) · [PDF](https://aixiv.online/pdf/2701.00555v1) · [Source](https://aixiv.online/src/2701.00555v1) | 소수 `q>16`에서 `f(16q)`의 정확한 이진 자릿수 공식, 모든 홀수의 예외 개수 `Θ(X^θ)`, `θ=log₂ρ≈0.4867332841<1/2`, 소수 예외에는 상한만. 일반 추측 미결. / Exact cofactor-16 formula and sharp odd-integer digit-defined exception exponent; upper bound only for prime exceptions. | 등재 / Listed |
 | 18 | [Erdős #945 — 연속 정수의 서로 다른 약수 개수 / Distinct divisor counts](https://aixiv.online/problems/erdos-945) | [2701.00556 v1](https://aixiv.online/abs/2701.00556) · [PDF](https://aixiv.online/pdf/2701.00556v1) · [Source](https://aixiv.online/src/2701.00556v1) | 이진 소수 태그와 제곱인수 제거로 `F(X) ≫ log X / ((log log X)^3 log log log X)`, 해당 길이의 블록 시작점 `≥X^(3/4)/9` (충분히 큰 X). Erdős–Mirsky 선행 결과 인정, 일반 상한 문제 미결. / Unconditional constructive lower bound and count of qualifying starts, not the general upper-bound question. | 신규 확인 중 / Checking |
+| 19 | [Koblitz — 타원곡선 소수 위수 추측 / Prime orders of elliptic curves (related problem)](https://aixiv.online/problems/koblitz-conjecture) | [2701.00557 v1](https://aixiv.online/abs/2701.00557) · [PDF](https://aixiv.online/pdf/2701.00557v1) · [Source](https://aixiv.online/src/2701.00557v1) | CM 곡선 `y²=x³−x`, 분해 소수 p≡1 mod4에서 반대 이차 꼬임 두 위수의 정규화 최대공약수 `D_p=gcd(N₋,N₊)/4`의 정확한 분포(각 고정 m, 두 mod8 잉여류)와 오일러곱, `0.8452785505<δ(1)<0.8497040927`. 일반 소수 위수 추측이나 BSD 해결 아님. / Unconditional exact-value distribution of the common divisor for opposite quadratic twists of this CM curve, with explicit Euler product; no prime-order or BSD claim. | 신규 확인 중 / Checking |
 
 ## 검증 원칙 / Verification principles
 
