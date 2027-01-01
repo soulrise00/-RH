@@ -2,15 +2,15 @@
 
 **ZEROZONE Research Institute · aiXiv 공개 연구 기록 / Public research record**
 
-2027년 1월 1일 18:14 KST 기준, aiXiv에 공개된 원고 13편 중 12편은 목록 등재, 1편은 신규 등록 심사 중입니다. 아래는 각 난제의 원문과 공개 원고, 해당 논문이 입증하거나 주장하는 정확한 범위를 연결한 기록입니다.
+2027년 1월 1일 18:26 KST 기준, aiXiv에 공개된 원고 14편 중 13편은 목록 등재, 1편은 신규 등록 심사 중입니다. 아래는 각 난제의 원문과 공개 원고, 해당 논문이 입증하거나 주장하는 정확한 범위를 연결한 기록입니다.
 
-As of 1 January 2027, 18:14 KST, 13 manuscripts have public aiXiv records: 12 listed and one new submission checking. The table links the original questions and public papers, with their specific mathematical scope.
+As of 1 January 2027, 18:26 KST, 14 manuscripts have public aiXiv records: 13 listed and one new submission checking. The table links the original questions and public papers, with their specific mathematical scope.
 
 > **범위 / Scope:** 제한된 정리, 상한 개선 및 조건부 결과를 포함합니다. 난제 전체 해결을 뜻하지 않으며, aiXiv 목록 등재는 학술지 동료심사 통과 또는 독립 재현 인증과 동일하지 않습니다. / These are restricted theorems, improved bounds and conditional results, not claims that the underlying open problems are fully solved. Listing is not journal peer review or certification of independent reproduction.
 
 ## 공개 논문 / Public manuscripts
 
-12편이 목록 등재되었으며, 그중 10편은 해당 난제 목록의 실제 결과 연결도 이전 확인했습니다. 4·6번은 목록 등재되었으나 난제 목록 연결은 아직 확인되지 않았으며 13번은 신규 심사 중입니다. / Twelve papers are listed; ten have previously verified problem-index associations. Rows 4 and 6 are listed but their problem-index association is not yet confirmed; row 13 is checking.
+13편이 목록 등재되었으며, 그중 10편은 해당 난제 목록의 실제 결과 연결도 이전 확인했습니다. 4·6·13번은 목록 등재되었으나 난제 목록 연결은 아직 확인되지 않았으며 14번은 신규 심사 중입니다. / Thirteen papers are listed; ten have previously verified problem-index associations. Rows 4, 6 and 13 are listed but their problem-index association is not yet confirmed; row 14 is checking.
 
 [aiXiv 연구자 프로필 / Research profile](https://aixiv.online/user/soulrise00) · [논문 검수 체크리스트 / Submission checklist](quality-checklist.md)
 
@@ -30,7 +30,8 @@ As of 1 January 2027, 18:14 KST, 13 manuscripts have public aiXiv records: 12 li
 | 10 | [Defant — 복소 약수함수 값의 연결성 / Complex divisor sum connectedness](https://aixiv.online/problems/defants-question-on-connectedness-of-closures-of-complex-divisor-function-values) | [2612.13848 v1](https://aixiv.online/abs/2612.13848) · [PDF](https://aixiv.online/pdf/2612.13848v1) · [Source](https://aixiv.online/src/2612.13848v1) | 모든 허수부에 대해 `Re(c)≤−99/50`에서 약수합 값 집합의 폐포가 비연결. / Unconditional uniform disconnection half-plane; not the entire connectedness region. | 등재 / Listed |
 | 11 | [Gurak — 마지막 가우스 주기 / Degree of the last Gauss period](https://aixiv.online/problems/guraks-conjecture-on-last-gauss-period) | [2612.13852 v1](https://aixiv.online/abs/2612.13852) · [PDF](https://aixiv.online/pdf/2612.13852v1) · [Source](https://aixiv.online/src/2612.13852v1) | Qiang 정리 1.4 가정, `p>e` 및 `e divides p^r−1`에서 지수 `1≤e≤51` 전체, 2–300 중 250개 검증. / Conditional degree formula, all extension degrees in the stated indices; other indices remain unresolved by these tests. | 등재 / Listed |
 | 12 | [Catalan — 허이차체 정수환 방정식 / Imaginary quadratic integers](https://aixiv.online/problems/catalans-equation-over-rings-of-integers-of-imaginary-quadratic-fields) | [2612.13854 v1](https://aixiv.online/abs/2612.13854) · [PDF](https://aixiv.online/pdf/2612.13854v1) · [Source](https://aixiv.online/src/2612.13854v1) | 단원·혼합단원 해 분류; 비단원이며 노름이 곱셈 종속인 경우 정확히 4개 순서쌍, `Q(√−7)`, 지수 (2,3), 노름 2. / Unconditional exact classification in the stated norm-dependent and unit cases; multiplicatively independent norm cases remain open. | 등재 / Listed |
-| 13 | [Ramanujan — 사변수 이차형식의 예외 정수 / Exceptional integers for quaternary forms](https://aixiv.online/problems/ramanujans-exceptional-integers-for-forms-2-x2-y2-z2-nu2) | [2701.00091 v1](https://aixiv.online/abs/2701.00091) · [PDF](https://aixiv.online/pdf/2701.00091v1) · [Source](https://aixiv.online/src/2701.00091v1) | 모든 홀수 `n≥3`에서 예외 정수의 정확한 개수·최대값 및 `25n−1008≤L(n)≤25n−24`, 양 끝값 무한히 달성; 결손의 극한분포 26개 값, 평균 `892/3`. `n=1` 예외 없음. Ramanujan·Hong 선행 분류·상한 인정. / Exact counts and largest exceptions, sharp two-sided bounds and limiting gap distribution for the specified forms; prior classification and upper bound credited. | 신규 확인 중 / Checking |
+| 13 | [Ramanujan — 사변수 이차형식의 예외 정수 / Exceptional integers for quaternary forms](https://aixiv.online/problems/ramanujans-exceptional-integers-for-forms-2-x2-y2-z2-nu2) | [2701.00091 v1](https://aixiv.online/abs/2701.00091) · [PDF](https://aixiv.online/pdf/2701.00091v1) · [Source](https://aixiv.online/src/2701.00091v1) | 모든 홀수 `n≥3`에서 예외 정수의 정확한 개수·최대값 및 `25n−1008≤L(n)≤25n−24`, 양 끝값 무한히 달성; 결손의 극한분포 26개 값, 평균 `892/3`. `n=1` 예외 없음. Ramanujan·Hong 선행 분류·상한 인정. / Exact counts and largest exceptions, sharp two-sided bounds and limiting gap distribution for the specified forms; prior classification and upper bound credited. | 등재 / Listed |
+| 14 | [Erdős #124 — 여러 밑의 서로 다른 거듭제곱 합 / Sums of distinct powers of several bases](https://aixiv.online/problems/erdos-124) | [2701.00551 v1](https://aixiv.online/abs/2701.00551) · [PDF](https://aixiv.online/pdf/2701.00551v1) · [Source](https://aixiv.online/src/2701.00551v1) | 홀수 `d≥3`, 지수 하한 `s≥1`의 `{2,d}` 거듭제곱 합에서 `max(v₂(d−1),v₂(d+1))≥⌈s/2⌉`이면 정확한 도체 공식 6개 분기; 일반 밑 집합 추측은 미결. / Exact conductor formula for the stated binary-plus-odd residue families; not the general conjecture. Prior Honeycutt results credited and full-preprint comparison limited. | 신규 확인 중 / Checking |
 
 ## 검증 원칙 / Verification principles
 
