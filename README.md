@@ -1,6 +1,9 @@
-# 리만 가설 연구 Lean 검증 (Yun Jong Seok)
+# ZEROZONE Research Institute · 제로존 연구소 (Yun Jong Seok)
 
 ## Public research / 공개 연구 자료
+
+- [aiXiv 난제 성과판 · Problem & research achievements](aixiv/README.md) — 공개 난제 원문, 실제 논문, 입증 범위, 버전 및 등재 상태를 함께 기록합니다.
+- [논문 제출 오답노트 체크리스트 · Submission quality gates](aixiv/quality-checklist.md) — 모든 신규 원고의 원전·증명·재현성·공개 검수 기준.
 
 - [연구 홈 · Research home](https://soulrise00.github.io/-RH/) — 두 연구의 소개와 한영 논문·그림 해설.
 - [07 · 소수합의 상쇄 / Cancellation in sparse prime sums](docs/research-07/07-paper) · [그림 해설 / Visual guides](docs/research-07/07-visual-guides)
