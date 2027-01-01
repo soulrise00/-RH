@@ -2,15 +2,15 @@
 
 **ZEROZONE Research Institute · aiXiv 공개 연구 기록 / Public research record**
 
-2027년 1월 1일 19:49 KST 기준, aiXiv에 공개된 원고 21편 중 20편은 목록 등재, 1편은 신규 등록 심사 중입니다. 아래는 각 난제의 원문과 공개 원고, 해당 논문이 입증하거나 주장하는 정확한 범위를 연결한 기록입니다.
+2027년 1월 1일 20:02 KST 기준, aiXiv에 공개된 원고 22편 중 21편은 목록 등재, 1편은 신규 등록 심사 중입니다. 아래는 각 난제의 원문과 공개 원고, 해당 논문이 입증하거나 주장하는 정확한 범위를 연결한 기록입니다.
 
-As of 1 January 2027, 19:49 KST, 21 manuscripts have public aiXiv records: 20 listed and one new submission checking. The table links the original questions and public papers, with their specific mathematical scope.
+As of 1 January 2027, 20:02 KST, 22 manuscripts have public aiXiv records: 21 listed and one new submission checking. The table links the original questions and public papers, with their specific mathematical scope.
 
 > **범위 / Scope:** 제한된 정리, 상한 개선 및 조건부 결과를 포함합니다. 난제 전체 해결을 뜻하지 않으며, aiXiv 목록 등재는 학술지 동료심사 통과 또는 독립 재현 인증과 동일하지 않습니다. / These are restricted theorems, improved bounds and conditional results, not claims that the underlying open problems are fully solved. Listing is not journal peer review or certification of independent reproduction.
 
 ## 공개 논문 / Public manuscripts
 
-20편이 목록 등재되었으며, 그중 10편은 해당 난제 목록의 실제 결과 연결도 이전 확인했습니다. 4·6·13–20번은 목록 등재되었으나 난제 목록 연결은 아직 확인되지 않았으며 21번은 신규 심사 중입니다. / Twenty papers are listed; ten have previously verified problem-index associations. Rows 4, 6 and 13–20 are listed but their problem-index association is not yet confirmed; row 21 is checking.
+21편이 목록 등재되었으며, 그중 10편은 해당 난제 목록의 실제 결과 연결도 이전 확인했습니다. 4·6·13–21번은 목록 등재되었으나 난제 목록 연결은 아직 확인되지 않았으며 22번은 신규 심사 중입니다. / Twenty-one papers are listed; ten have previously verified problem-index associations. Rows 4, 6 and 13–21 are listed but their problem-index association is not yet confirmed; row 22 is checking.
 
 [aiXiv 연구자 프로필 / Research profile](https://aixiv.online/user/soulrise00) · [논문 검수 체크리스트 / Submission checklist](quality-checklist.md)
 
@@ -38,7 +38,8 @@ As of 1 January 2027, 19:49 KST, 21 manuscripts have public aiXiv records: 20 li
 | 18 | [Erdős #945 — 연속 정수의 서로 다른 약수 개수 / Distinct divisor counts](https://aixiv.online/problems/erdos-945) | [2701.00556 v1](https://aixiv.online/abs/2701.00556) · [PDF](https://aixiv.online/pdf/2701.00556v1) · [Source](https://aixiv.online/src/2701.00556v1) | 이진 소수 태그와 제곱인수 제거로 `F(X) ≫ log X / ((log log X)^3 log log log X)`, 해당 길이의 블록 시작점 `≥X^(3/4)/9` (충분히 큰 X). Erdős–Mirsky 선행 결과 인정, 일반 상한 문제 미결. / Unconditional constructive lower bound and count of qualifying starts, not the general upper-bound question. | 등재 / Listed |
 | 19 | [Koblitz — 타원곡선 소수 위수 추측 / Prime orders of elliptic curves (related problem)](https://aixiv.online/problems/koblitz-conjecture) | [2701.00557 v1](https://aixiv.online/abs/2701.00557) · [PDF](https://aixiv.online/pdf/2701.00557v1) · [Source](https://aixiv.online/src/2701.00557v1) | CM 곡선 `y²=x³−x`, 분해 소수 p≡1 mod4에서 반대 이차 꼬임 두 위수의 정규화 최대공약수 `D_p=gcd(N₋,N₊)/4`의 정확한 분포(각 고정 m, 두 mod8 잉여류)와 오일러곱, `0.8452785505<δ(1)<0.8497040927`. 일반 소수 위수 추측이나 BSD 해결 아님. / Unconditional exact-value distribution of the common divisor for opposite quadratic twists of this CM curve, with explicit Euler product; no prime-order or BSD claim. | 등재 / Listed |
 | 20 | [Erdős #1055 — Erdős–Selfridge 소수 계급 / Prime classes](https://aixiv.online/problems/erdos-1055) | [2701.00559 v1](https://aixiv.online/abs/2701.00559) · [PDF](https://aixiv.online/pdf/2701.00559v1) · [Source](https://aixiv.online/src/2701.00559v1) | 누적 소수 계급 개수의 정량적 상한: `limsup log N₂(X)/(log X)^(2/3) ≤ 3(A/4)^(1/3)`, `A≈0.52258`, 고차 계급의 균일 반복로그 상한. 각 계급 무한성 및 최소 소수의 성장 문제는 미결. / Unconditional cumulative cardinality bounds with explicit constants and uniform higher-class estimate; not exact-class infinitude or least-prime growth. | 등재 / Listed |
-| 21 | [Congruent number problem — 합동수 문제 / Congruent number problem](https://aixiv.online/problems/congruent-number-problem) | [2701.00562 v1](https://aixiv.online/abs/2701.00562) · [PDF](https://aixiv.online/pdf/2701.00562v1) · [Source](https://aixiv.online/src/2701.00562v1) | 모든 소인수 `p≡3 mod 8`인 제곱인수 없는 d의 순수 2-Selmer rank, 고정 k 분포 정확 유한 공식과 `s₂(2d)=s₂(d)+(k mod 2)`, 순차 극한의 rank-zero Selmer 확률 `0.5686989463…`. Monsky와 Rhoades 정리 사용; 일반 합동수/BSD 해결 아님. / Exact restricted fixed-k pure 2-Selmer law and sequential zero-Selmer probability, not a general rank distribution or BSD proof. | 신규 확인 중 / Checking |
+| 21 | [Congruent number problem — 합동수 문제 / Congruent number problem](https://aixiv.online/problems/congruent-number-problem) | [2701.00562 v1](https://aixiv.online/abs/2701.00562) · [PDF](https://aixiv.online/pdf/2701.00562v1) · [Source](https://aixiv.online/src/2701.00562v1) | 모든 소인수 `p≡3 mod 8`인 제곱인수 없는 d의 순수 2-Selmer rank, 고정 k 분포 정확 유한 공식과 `s₂(2d)=s₂(d)+(k mod 2)`, 순차 극한의 rank-zero Selmer 확률 `0.5686989463…`. Monsky와 Rhoades 정리 사용; 일반 합동수/BSD 해결 아님. / Exact restricted fixed-k pure 2-Selmer law and sequential zero-Selmer probability, not a general rank distribution or BSD proof. | 등재 / Listed |
+| 22 | [Fan — shifted-prime divisors second moment](https://aixiv.online/problems/fans-conjecture-on-second-moment-of-number-of-shifted-prime-divisors) · [Fan–Pomerance — higher moments](https://aixiv.online/problems/fan-pomerance-conjecture-on-moments-of-shifted-prime-divisor-function) | [2701.00564 v1](https://aixiv.online/abs/2701.00564) · [PDF](https://aixiv.online/pdf/2701.00564v1) · [Source](https://aixiv.online/src/2701.00564v1) | 소수 p의 p−1이 n을 나누는 개수 ω*(n)의 제곱합에 대해 무조건적 극한하한 `liminf Σω*(n)²/(X log X)>3.12461341960384` (조건부 추측값의 약 97.73%). 정확한 점근식·상한 계수·고차 모멘트는 미결. / Unconditional explicit lower coefficient, not the exact asymptotic or higher moments. | 신규 확인 중 / Checking |
 
 ## 검증 원칙 / Verification principles
 
