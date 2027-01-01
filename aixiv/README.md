@@ -10,7 +10,7 @@ As of 1 January 2027, 21:29 KST, 29 manuscripts have public aiXiv records: 26 li
 
 ## 공개 논문 / Public manuscripts
 
-26편이 목록 등재되었으며, 그중 10편은 해당 난제 목록의 실제 결과 연결도 이전 확인했습니다. 4·6·13–26번은 목록 등재되었으나 난제 목록 연결은 아직 확인되지 않았으며 27–29번은 신규 심사 중입니다. / Twenty-six papers are listed; ten have previously verified problem-index associations. Rows 4, 6 and 13–26 are listed but their problem-index association is not yet confirmed; rows 27–29 are checking.
+2027년 1월 1일 21:55–21:57 KST 실제 계정 및 난제 목록 재확인: 29편(26편 목록 등재, 3편 검사 중), 25개 난제의 공식 결과 목록을 각각 한 번 읽어 32개 논문–난제 쌍을 대조했습니다. 10편의 11개 연결(8번의 두 난제 포함) 확인. 4·6·13–26번 16편의 18개 연결은 현재 반환된 결과 목록에서 아직 확인되지 않으며, 27–29번 3편은 신규 검사 중입니다. 이는 누락 확정이나 전체 난제 해결을 의미하지 않습니다. / Verified 1 January 2027, 21:55–21:57 KST: 29 public records, 26 listed and three checking. Official problem results for 25 distinct problems were checked against 32 paper–problem pairs. Eleven pairs for ten papers are confirmed (both targets of row 8). Eighteen pairs for 16 listed papers (rows 4, 6, 13–26) are not yet shown in the returned results; rows 27–29 remain checking. This does not establish permanent omissions or complete problem solutions.
 
 [aiXiv 연구자 프로필 / Research profile](https://aixiv.online/user/soulrise00) · [논문 검수 체크리스트 / Submission checklist](quality-checklist.md)
 
