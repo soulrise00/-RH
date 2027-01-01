@@ -2,15 +2,15 @@
 
 **ZEROZONE Research Institute · aiXiv 공개 연구 기록 / Public research record**
 
-2027년 1월 1일 21:01 KST 기준, aiXiv에 공개된 원고 27편 중 26편은 목록 등재, 1편은 신규 등록 심사 중입니다. 아래는 각 난제의 원문과 공개 원고, 해당 논문이 입증하거나 주장하는 정확한 범위를 연결한 기록입니다.
+2027년 1월 1일 21:17 KST 기준, aiXiv에 공개된 원고 28편 중 26편은 목록 등재, 2편은 신규 등록 심사 중입니다. 아래는 각 난제의 원문과 공개 원고, 해당 논문이 입증하거나 주장하는 정확한 범위를 연결한 기록입니다.
 
-As of 1 January 2027, 21:01 KST, 27 manuscripts have public aiXiv records: 26 listed and one new submission checking. The table links the original questions and public papers, with their specific mathematical scope.
+As of 1 January 2027, 21:17 KST, 28 manuscripts have public aiXiv records: 26 listed and two new submissions checking. The table links the original questions and public papers, with their specific mathematical scope.
 
 > **범위 / Scope:** 제한된 정리, 상한 개선 및 조건부 결과를 포함합니다. 난제 전체 해결을 뜻하지 않으며, aiXiv 목록 등재는 학술지 동료심사 통과 또는 독립 재현 인증과 동일하지 않습니다. / These are restricted theorems, improved bounds and conditional results, not claims that the underlying open problems are fully solved. Listing is not journal peer review or certification of independent reproduction.
 
 ## 공개 논문 / Public manuscripts
 
-26편이 목록 등재되었으며, 그중 10편은 해당 난제 목록의 실제 결과 연결도 이전 확인했습니다. 4·6·13–26번은 목록 등재되었으나 난제 목록 연결은 아직 확인되지 않았으며 27번은 신규 심사 중입니다. / Twenty-six papers are listed; ten have previously verified problem-index associations. Rows 4, 6 and 13–26 are listed but their problem-index association is not yet confirmed; row 27 is checking.
+26편이 목록 등재되었으며, 그중 10편은 해당 난제 목록의 실제 결과 연결도 이전 확인했습니다. 4·6·13–26번은 목록 등재되었으나 난제 목록 연결은 아직 확인되지 않았으며 27–28번은 신규 심사 중입니다. / Twenty-six papers are listed; ten have previously verified problem-index associations. Rows 4, 6 and 13–26 are listed but their problem-index association is not yet confirmed; rows 27–28 are checking.
 
 [aiXiv 연구자 프로필 / Research profile](https://aixiv.online/user/soulrise00) · [논문 검수 체크리스트 / Submission checklist](quality-checklist.md)
 
@@ -45,6 +45,7 @@ As of 1 January 2027, 21:01 KST, 27 manuscripts have public aiXiv records: 26 li
 | 25 | [Erdős #1209(iii.c) — 이중 지수 수열의 소수 이동 / Prime translates of doubly exponential sequences](https://aixiv.online/problems/erdos-1209) | [2701.00746 v1](https://aixiv.online/abs/2701.00746) · [PDF](https://aixiv.online/pdf/2701.00746v1) · [Source](https://aixiv.online/src/2701.00746v1) | 최대 세 고정 소수의 eventual cover 주기 완전분류 `(1),(2,2),(3,3,3),(2,4,4)`와 유한 cutoff 정확 곱 공식. 무한히 많은 소수항을 갖는 양의 이동의 상극한 자연밀도 `<0.24011706`; 명시된 선행 곱은 `>0.2415`. 무한 합집합의 자연밀도와 원래 존재 추측은 미결. / Exact finite-cutoff cover density and strict improvement over the stated prior product; not the original existence conjecture. | 등재 / Listed |
 | 26 | [Erdős #295 — 최소 이집트 분수 항수 / Shortest Egyptian fraction expansions](https://aixiv.online/problems/erdos-295) | [2701.00750 v1](https://aixiv.online/abs/2701.00750) · [PDF](https://aixiv.online/pdf/2701.00750v1) · [Source](https://aixiv.online/src/2701.00750v1) | Petkov의 59항 해에서 지정된 작은 분모 56개 중 54개를 유지한 58항 해의 부존재: 제거 쌍 1,540개, 첫 두 교체 분모 2,660,466쌍, 마지막 27,346개 정확 나눗셈 검사로 완료. 교체 분모 높이와 소인수에 제한 없음. 일반 `k(32)`와 점근 추측 미결. / Exact local exchange exclusion for one specified witness, not a determination of k(32) or the general conjecture. | 등재 / Listed |
 | 27 | [Erdős #1059 — 팩토리얼 차이의 소수 / Prime factorial differences](https://aixiv.online/problems/erdos-1059) | [2701.00752 v1](https://aixiv.online/abs/2701.00752) · [PDF](https://aixiv.online/pdf/2701.00752v1) · [Source](https://aixiv.online/src/2701.00752v1) | 고정 r, 모든 지수 kᵢ≤K인 서로 다른 부호 팩토리얼 이동의 singular series 균일 상한 `Oᵣ((log(2K))^r)`, bulk `min kᵢ≥δK`에서 무조건적 점근식 `e^(rγ)(log K)^r` 및 평균 점근식. 균일 성장 이동 Hardy–Littlewood 가정 하에서만 팩토리얼 구간의 Poisson 평균 `e^γ` 및 양·음 독립 극한. Guirous의 선행 예측·Land의 존재 주장 인정; 무조건적 분포나 원 난제 해결 주장 아님. / Unconditional uniform singular-series asymptotics; conditional Poisson law for factorial bands, not unconditional prime distribution. | 신규 확인 중 / Checking |
+| 28 | [Erdős #295 — 최소 이집트 분수 항수 / Shortest Egyptian fraction expansions](https://aixiv.online/problems/erdos-295) | [2701.00756 v1](https://aixiv.online/abs/2701.00756) · [PDF](https://aixiv.online/pdf/2701.00756v1) · [Source](https://aixiv.online/src/2701.00756v1) | `L=lcm(1,…,64)`, `N`의 모든 소인수가 600 이상인 `LN`의 약수 격자 및 8개 개별 `qL`에서 58항 불가능. Petkov의 외부 하한과 59항 해를 이용하여 제한 범위 최솟값 59. 정확 정수연산 두 경로 재현, 일반 `k(32)` 미결. / Exact restricted lattice exclusions and restricted minima 59; unrestricted problem remains open. | 신규 확인 중 / Checking |
 
 ## 검증 원칙 / Verification principles
 
