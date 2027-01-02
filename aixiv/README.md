@@ -2,9 +2,9 @@
 
 **ZEROZONE Research Institute · aiXiv 공개 연구 기록 / Public research record**
 
-2027년 1월 2일 15:43 KST 기준, aiXiv 공개 원고 33편의 목록 등재를 확인했습니다. 신규 32·33번째 원고도 공개 API에서 각각 목록 등재가 확인되었습니다. 아래는 원문 난제 또는 관련 연구 주제와 공개 원고가 주장하는 정확한 범위를 연결한 기록입니다.
+2027년 1월 2일 15:50 KST 기준, aiXiv 실제 접수 원고 34편(목록 등재 33편, 신규 1편 목록 미등재)을 확인했습니다. 아래는 원문 난제 또는 관련 연구 주제와 공개 원고가 주장하는 정확한 범위를 연결한 기록입니다.
 
-As of 2 January 2027, 15:43 KST, 33 public paper records are confirmed as listed. The public API also confirms listing of the two newest records. The table distinguishes the original question or related topic from the stated scope of each manuscript.
+As of 2 January 2027, 15:50 KST, 34 receipt records are confirmed, 33 listed and one newly received but not yet listed. The table distinguishes the original question or related topic from the stated scope of each manuscript.
 
 > **범위 / Scope:** 제한된 정리, 상한 개선 및 조건부 결과를 포함합니다. 난제 전체 해결을 뜻하지 않으며, aiXiv 목록 등재는 학술지 동료심사 통과 또는 독립 재현 인증과 동일하지 않습니다. / These are restricted theorems, improved bounds and conditional results, not claims that the underlying open problems are fully solved. Listing is not journal peer review or certification of independent reproduction.
 
@@ -17,6 +17,8 @@ As of 2 January 2027, 15:43 KST, 33 public paper records are confirmed as listed
 2027년 1월 2일 15:40 KST 추가: 32번은 공개 API에서 v1, `listed: true`로 확인되었습니다. BSD 관련 산술 연구이며 공식 난제 결과 연결이나 독립 재현 인증을 주장하지 않습니다. / Row 32 is now confirmed as listed v1; it is related arithmetic research, not a claimed problem linkage or independently reproduced result.
 
 2027년 1월 2일 15:43 KST 추가: 33번 또한 공개 API v1, `listed: true`이며 관련 산술 연구의 독립 재현 상태는 미확인입니다. / Row 33 is also confirmed listed v1; independent reproduction is not certified.
+
+2027년 1월 2일 15:50 KST 추가: 34번의 공개 API에서 실제 v1 접수 및 `listed: false` 확인. 리만 가설 관련 해석 연구이며 독립 재현 인증 또는 공식 난제 연결은 확인되지 않았습니다. / Row 34 has a verified public v1 receipt, not yet listed; independent reproduction and official problem linkage are unconfirmed.
 
 [aiXiv 연구자 프로필 / Research profile](https://aixiv.online/user/soulrise00) · [논문 검수 체크리스트 / Submission checklist](quality-checklist.md)
 
@@ -57,6 +59,7 @@ As of 2 January 2027, 15:43 KST, 33 public paper records are confirmed as listed
 | 31 | [BSD — 관련 해석·산술 정규화 연구 / Related normalization study](https://aixiv.online/problems/birch-swinnerton-dyer-conjecture) | [2701.00932 v1](https://aixiv.online/abs/2701.00932) · [PDF](https://aixiv.online/pdf/2701.00932v1) · [Source](https://aixiv.online/src/2701.00932v1) | 도체 389 타원곡선에서 모듈러 소스의 유한부분, 국소 및 푸리에 극한의 계수와 명시적 산술 경로 비교. 중심 L값 계산이나 일반 BSD 증명 아님. / Exact source normalization on the conductor-389 curve and arithmetic path comparisons; not a central L-value evaluation or general BSD proof. | 등재 / Listed |
 | 32 | [BSD — 관련 모듈러 야코비안 산술 연구 / Related modular Jacobian arithmetic](https://aixiv.online/problems/birch-swinnerton-dyer-conjecture) | [2701.00962 v1](https://aixiv.online/abs/2701.00962) · [PDF](https://aixiv.online/pdf/2701.00962v1) · [Source](https://aixiv.online/src/2701.00962v1) | 공개 원고는 도체 389 타원곡선과 레벨 3112 모듈러 야코비안 사이의 정수 확장 차수 80, Tate-module 확장 차수 16 및 5를 제시합니다. 일반 BSD 증명이나 독립 재현 인증 아님. / The manuscript states exact integral extension order 80 and local Tate-module orders 16 and 5 in this specified arithmetic setting; not a general BSD proof or independently reproduced claim. | 등재 / Listed |
 | 33 | [BSD — 관련 모듈러 섬유 산술 연구 / Related modular-fibre arithmetic](https://aixiv.online/problems/birch-swinnerton-dyer-conjecture) | [2701.00964 v1](https://aixiv.online/abs/2701.00964) · [PDF](https://aixiv.online/pdf/2701.00964v1) · [Source](https://aixiv.online/src/2701.00964v1) | 도체 389 타원곡선의 지정된 모듈러 섬유에서 교차상 Q에 대한 두 비틀림 아닌 점 및 차수 480 이하인 점의 체에 대한 랭크 증가를 원고가 제시합니다. 지정된 켤레쌍의 반불변 성분 결과이며 전체 가중 섬유합의 비소멸이나 일반 BSD 증명 아님. / The manuscript states certified infinite-order cross-image combinations in a specified modular fibre and rank growth over a field of degree at most 480; not nonvanishing of the full weighted fibre sum or a general BSD proof. | 등재 / Listed |
+| 34 | 리만 가설 — 관련 소수 합성곱 연구 / RH-related prime convolution | [2701.00967 v1](https://aixiv.online/abs/2701.00967) · [PDF](https://aixiv.online/pdf/2701.00967v1) · [Source](https://aixiv.online/src/2701.00967v1) | 원고는 이동하는 몫 절단의 긴·짧은 소수 합성곱 성분에서 역 제타함수 도함수의 극점 이동과 고차 극점 계수의 정확 상쇄를 제시합니다. 리만 가설 또는 전체 부호 있는 고약수 합의 상계 증명 아님. / The manuscript states transported poles and exact cancellation of higher-order pole coefficients in a moving quotient split; not a proof of RH or a bound for the full signed high-divisor sum. | 접수·목록 미등재 / Received, not listed |
 
 ## 검증 원칙 / Verification principles
 
