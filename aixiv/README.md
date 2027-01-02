@@ -2,9 +2,9 @@
 
 **ZEROZONE Research Institute · aiXiv 공개 연구 기록 / Public research record**
 
-2027년 1월 2일 15:30 KST 기준, aiXiv 연구자 프로필에서 공개 원고 32편을 확인했습니다. 기존 31편의 목록 등재를 확인했으며 신규 1편은 공개 접수되었지만 목록 검사가 아직 완료되지 않았습니다. 아래는 원문 난제 또는 관련 연구 주제와 공개 원고가 주장하는 정확한 범위를 연결한 기록입니다.
+2027년 1월 2일 15:40 KST 기준, aiXiv 공개 원고 32편의 목록 등재를 확인했습니다. 신규 32번째 원고도 공개 API에서 목록 등재가 확인되었습니다. 아래는 원문 난제 또는 관련 연구 주제와 공개 원고가 주장하는 정확한 범위를 연결한 기록입니다.
 
-As of 2 January 2027, 15:30 KST, 32 public paper records are visible on the profile. The previous 31 records were confirmed as listed; one new record is publicly accessible but not yet listed. The table distinguishes the original question or related topic from the stated scope of each manuscript.
+As of 2 January 2027, 15:40 KST, 32 public paper records are confirmed as listed. The public API also confirms listing of the newest record. The table distinguishes the original question or related topic from the stated scope of each manuscript.
 
 > **범위 / Scope:** 제한된 정리, 상한 개선 및 조건부 결과를 포함합니다. 난제 전체 해결을 뜻하지 않으며, aiXiv 목록 등재는 학술지 동료심사 통과 또는 독립 재현 인증과 동일하지 않습니다. / These are restricted theorems, improved bounds and conditional results, not claims that the underlying open problems are fully solved. Listing is not journal peer review or certification of independent reproduction.
 
@@ -14,7 +14,7 @@ As of 2 January 2027, 15:30 KST, 32 public paper records are visible on the prof
 
 2027년 1월 2일 13:30 KST 추가 확인: 기존 27–29번과 신규 30–31번은 각각 공개 API에서 `listed: true`이며, 현재 조회한 #1059, #295, BSD 공식 결과 목록에는 이 다섯 ID의 연결이 아직 확인되지 않습니다. 30–31번은 BSD와 관련된 제한 연구이며, 공식 난제 레코드와의 연결을 주장하지 않습니다. / On 2 January 2027, the API confirms all five records individually as listed; none of these five IDs was found on the returned official results of the corresponding problem pages. Rows 30–31 are related research, not claims of formal problem linkage.
 
-2027년 1월 2일 15:30 KST 추가: 신규 32번은 공개 API에서 v1, `listed: false`를 확인했습니다. BSD 관련 산술 연구이며 공식 난제 결과 연결이나 독립 재현 인증을 주장하지 않습니다. / The new row 32 is public v1 but not yet listed; it is related arithmetic research, not a claimed problem linkage or independently reproduced result.
+2027년 1월 2일 15:40 KST 추가: 32번은 공개 API에서 v1, `listed: true`로 확인되었습니다. BSD 관련 산술 연구이며 공식 난제 결과 연결이나 독립 재현 인증을 주장하지 않습니다. / Row 32 is now confirmed as listed v1; it is related arithmetic research, not a claimed problem linkage or independently reproduced result.
 
 [aiXiv 연구자 프로필 / Research profile](https://aixiv.online/user/soulrise00) · [논문 검수 체크리스트 / Submission checklist](quality-checklist.md)
 
@@ -53,7 +53,7 @@ As of 2 January 2027, 15:30 KST, 32 public paper records are visible on the prof
 | 29 | [Erdős #295 — 최소 이집트 분수 항수 / Shortest Egyptian fraction expansions](https://aixiv.online/problems/erdos-295) | [2701.00759 v1](https://aixiv.online/abs/2701.00759) · [PDF](https://aixiv.online/pdf/2701.00759v1) · [Source](https://aixiv.online/src/2701.00759v1) | [앞선 격자 결과](https://aixiv.online/abs/2701.00756)에서 확장: 가상 58항 해에는 600 미만의 `L` 바깥 분모가 필수. 정확히 두 바깥 분모라면 공통 초과인수 후보 598개 중 557개 제외, 41개만 남음(앞선 결과에 더해 549개 추가 제외). Petkov의 외부 하한 아래 작은 분모에만 나타나는 새 소수 패턴 3개, 두 패턴 공존 불가. 일반 `k(32)` 미결. / Necessary outsider structure; 41 possible common-excess values; confined-prime restrictions using external lower bound; not the complete problem. | 등재 / Listed |
 | 30 | [BSD — 관련 타원곡선 산술 연구 / Related arithmetic study](https://aixiv.online/problems/birch-swinnerton-dyer-conjecture) | [2701.00929 v2](https://aixiv.online/abs/2701.00929) · [PDF](https://aixiv.online/pdf/2701.00929v2) · [Source](https://aixiv.online/src/2701.00929v2) | 두 명시적 period-five CM torsor의 최소 분해체 차수 5, 기저체 확장 후 공통 분해체의 상대 차수 25 및 랭크 하한을 다룬 제한 산술 결과. 일반 BSD·Sha 유한성 증명 아님. / Explicit splitting fields and rank lower bounds for two CM torsors; not a general BSD or Sha finiteness theorem. | 등재 / Listed |
 | 31 | [BSD — 관련 해석·산술 정규화 연구 / Related normalization study](https://aixiv.online/problems/birch-swinnerton-dyer-conjecture) | [2701.00932 v1](https://aixiv.online/abs/2701.00932) · [PDF](https://aixiv.online/pdf/2701.00932v1) · [Source](https://aixiv.online/src/2701.00932v1) | 도체 389 타원곡선에서 모듈러 소스의 유한부분, 국소 및 푸리에 극한의 계수와 명시적 산술 경로 비교. 중심 L값 계산이나 일반 BSD 증명 아님. / Exact source normalization on the conductor-389 curve and arithmetic path comparisons; not a central L-value evaluation or general BSD proof. | 등재 / Listed |
-| 32 | [BSD — 관련 모듈러 야코비안 산술 연구 / Related modular Jacobian arithmetic](https://aixiv.online/problems/birch-swinnerton-dyer-conjecture) | [2701.00962 v1](https://aixiv.online/abs/2701.00962) · [PDF](https://aixiv.online/pdf/2701.00962v1) · [Source](https://aixiv.online/src/2701.00962v1) | 공개 원고는 도체 389 타원곡선과 레벨 3112 모듈러 야코비안 사이의 정수 확장 차수 80, Tate-module 확장 차수 16 및 5를 제시합니다. 일반 BSD 증명이나 독립 재현 인증 아님. / The manuscript states exact integral extension order 80 and local Tate-module orders 16 and 5 in this specified arithmetic setting; not a general BSD proof or independently reproduced claim. | 공개·목록 검사 대기 / Public, not yet listed |
+| 32 | [BSD — 관련 모듈러 야코비안 산술 연구 / Related modular Jacobian arithmetic](https://aixiv.online/problems/birch-swinnerton-dyer-conjecture) | [2701.00962 v1](https://aixiv.online/abs/2701.00962) · [PDF](https://aixiv.online/pdf/2701.00962v1) · [Source](https://aixiv.online/src/2701.00962v1) | 공개 원고는 도체 389 타원곡선과 레벨 3112 모듈러 야코비안 사이의 정수 확장 차수 80, Tate-module 확장 차수 16 및 5를 제시합니다. 일반 BSD 증명이나 독립 재현 인증 아님. / The manuscript states exact integral extension order 80 and local Tate-module orders 16 and 5 in this specified arithmetic setting; not a general BSD proof or independently reproduced claim. | 등재 / Listed |
 
 ## 검증 원칙 / Verification principles
 
