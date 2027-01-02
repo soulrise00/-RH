@@ -2,9 +2,9 @@
 
 **ZEROZONE Research Institute · aiXiv 공개 연구 기록 / Public research record**
 
-2027년 1월 2일 16:30 KST 기준, aiXiv 실제 접수 원고 36편 전체 목록 등재를 확인했습니다. 아래는 원문 난제 또는 관련 연구 주제와 공개 원고가 주장하는 정확한 범위를 연결한 기록입니다.
+2027년 1월 2일 18:28 KST 기준, aiXiv 실제 접수 원고 37편 전체 목록 등재를 확인했습니다. 아래는 원문 난제 또는 관련 연구 주제와 공개 원고가 주장하는 정확한 범위를 연결한 기록입니다.
 
-As of 2 January 2027, 16:30 KST, all 36 receipt records are confirmed listed. The table distinguishes the original question or related topic from the stated scope of each manuscript.
+As of 2 January 2027, 18:28 KST, all 37 receipt records are confirmed listed. The table distinguishes the original question or related topic from the stated scope of each manuscript.
 
 > **범위 / Scope:** 제한된 정리, 상한 개선 및 조건부 결과를 포함합니다. 난제 전체 해결을 뜻하지 않으며, aiXiv 목록 등재는 학술지 동료심사 통과 또는 독립 재현 인증과 동일하지 않습니다. / These are restricted theorems, improved bounds and conditional results, not claims that the underlying open problems are fully solved. Listing is not journal peer review or certification of independent reproduction.
 
@@ -34,6 +34,8 @@ As of 2 January 2027, 16:30 KST, all 36 receipt records are confirmed listed. Th
 2027년 1월 2일 16:11 KST 추가: 33번의 동일 ID 개정판 v2 및 35번 v1 목록 등재, 36번 v1 접수·목록 미등재를 공개 API에서 확인했습니다. 개정판은 새 논문 편수로 계산하지 않습니다. / Row 33 is listed at v2, row 35 listed at v1, and row 36 received but not yet listed. A version change is not an additional paper.
 
 2027년 1월 2일 16:30 KST 추가: 33번 동일 ID v3(기존 v1·v2 유지)와 36번 v1 모두 목록 등재를 공개 API에서 확인했습니다. 새 논문 편수는 늘지 않았습니다. / The API confirms row 33 listed at v3 and row 36 listed at v1; the total remains 36 distinct papers.
+
+2027년 1월 2일 18:28 KST 추가: 18:20 KST에는 37번 v1이 검사 중이었고, 18:28 KST에는 프로필의 37개 ID를 모두 공식 공개 API에서 개별 조회하여 37/37 `listed: true`를 확인했습니다. / Row 37 was checking at 18:20 KST; the official public API now confirms all 37 individual records listed at 18:28 KST. Its arithmetic-intersection result is not a general BSD or central L-value theorem.
 
 [aiXiv 연구자 프로필 / Research profile](https://aixiv.online/user/soulrise00) · [논문 검수 체크리스트 / Submission checklist](quality-checklist.md)
 
@@ -77,6 +79,7 @@ As of 2 January 2027, 16:30 KST, all 36 receipt records are confirmed listed. Th
 | 34 | 리만 가설 — 관련 소수 합성곱 연구 / RH-related prime convolution | [2701.00967 v1](https://aixiv.online/abs/2701.00967) · [PDF](https://aixiv.online/pdf/2701.00967v1) · [Source](https://aixiv.online/src/2701.00967v1) | 원고는 이동하는 몫 절단의 긴·짧은 소수 합성곱 성분에서 역 제타함수 도함수의 극점 이동과 고차 극점 계수의 정확 상쇄를 제시합니다. 리만 가설 또는 전체 부호 있는 고약수 합의 상계 증명 아님. / The manuscript states transported poles and exact cancellation of higher-order pole coefficients in a moving quotient split; not a proof of RH or a bound for the full signed high-divisor sum. | 등재 / Listed |
 | 35 | 리만 가설 — 관련 고약수 합 연구 / RH-related high-divisor band | [2701.00969 v1](https://aixiv.online/abs/2701.00969) · [PDF](https://aixiv.online/pdf/2701.00969v1) · [Source](https://aixiv.online/src/2701.00969v1) | 공개 원고는 큰 소수 하나를 포함한 고약수 Möbius 잔차의 지정 대역에서 로그 모멘트 전개와 유한 모멘트 보상의 한계를 제시합니다. 전체 잔차 상쇄나 RH 증명 아님. / The manuscript states an all-orders logarithmic-moment expansion and an obstruction to finite-moment compensation for one specified high-divisor band; not a bound on the full residual or a proof of RH. | 등재 / Listed |
 | 36 | 타원곡선 — 국소 노름 연구 / Elliptic local norm images | [2701.00970 v1](https://aixiv.online/abs/2701.00970) · [PDF](https://aixiv.online/pdf/2701.00970v1) · [Source](https://aixiv.online/src/2701.00970v1) | p≥5 비분기 국소체의 좋은 감소 타원곡선과 차수 p 확장의 노름상 및 잔여 선형화 다항식 조건을 제시; Q_p에서 지수 1,p,p². 전역 분해 또는 일반 BSD 증명 아님. / The manuscript states explicit residual criteria for elliptic norm images in degree-p extensions of unramified local fields with good reduction, including indices 1,p,p² over Q_p; not global splitting or BSD. | 등재 / Listed |
+| 37 | [BSD — 관련 타원곡선 높이 평균 / Elliptic division-fibre height averages](https://aixiv.online/problems/birch-swinnerton-dyer-conjecture) | [2701.01279 v1](https://aixiv.online/abs/2701.01279) · [PDF](https://aixiv.online/pdf/2701.01279v1) · [Source](https://aixiv.online/src/2701.01279v1) | 공개 원고는 번역된 나눗셈 섬유의 정규화된 높이 합이 혼합 산술 교차수에 수렴하는 오차 `O_R((1+log m)/m²)`, 유한 예외 소수 집합과 서로소인 m에는 `O_R(m⁻²)`를 제시; 높이 쌍 복원과 양성 조건을 포함합니다. 중심 L값 혹은 일반 BSD 증명 아님. / The manuscript states quantitative translated-division-fibre height averages, canonical height pairing recovery and positivity characterization; not a central L-value identity or general BSD proof. | 등재 / Listed |
 
 ## 검증 원칙 / Verification principles
 
